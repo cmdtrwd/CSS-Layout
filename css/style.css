@@ -1,9 +1,24 @@
-.box-container{
-    display: flex;   
-    width: 80%; 
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.box-container {
+    display: flex;
+    width: 80%;
     margin: 0 auto;
+    padding: 32px;
     background-color: lightblue;
-    .box{
-        background-color:lightcoral;
+    justify-content: space-evenly;
+
+    .box {
+        background-color: lightcoral;
+        height: 100px;
+        width: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 }
