@@ -1,0 +1,9 @@
+.box-container{
+    display: flex;   
+    width: 80%; 
+    margin: 0 auto;
+    background-color: lightblue;
+    .box{
+        background-color:lightcoral;
+    }
+}
